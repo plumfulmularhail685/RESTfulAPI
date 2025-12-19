@@ -1,0 +1,9 @@
+engines:
+  rubocop:
+    enabled: false
+ratings:
+  paths:
+  - lib/**
+  - "**.rb"
+exclude_paths:
+  - spec/**/*
